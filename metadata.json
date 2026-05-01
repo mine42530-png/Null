@@ -1,0 +1,8 @@
+{
+  "name": "Null.ai",
+  "description": "A supreme voice-to-voice foreground AI app.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
